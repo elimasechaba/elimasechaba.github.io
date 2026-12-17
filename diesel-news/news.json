@@ -1,0 +1,125 @@
+{
+  "updated": "2026-12-17T08:30:00+02:00",
+  "stories": [
+    {
+      "id": "za-20261202-cef-downstream-richards-bay",
+      "date": "2026-12-02",
+      "region": "za",
+      "tag": "Deals",
+      "title": "CEF plans a state depot and forecourt network as five Richards Bay terminals are signed",
+      "summary": "The Central Energy Fund has issued a request for proposals for a national downstream business with depots, filling stations and logistics in all nine provinces, giving the appointed consultant two years for planning, design and site selection. The proposal cites a 15% to 30% allocation at Durban's Island View Terminal, which handles about 74% of the country's liquid bulk fuel imports. Separately, TNPA has concluded 25-year agreements with five Richards Bay terminal operators, including the CEF, expected to bring R17bn in combined investment.",
+      "source": "TimesLIVE",
+      "url": "https://www.timeslive.co.za/news/2026-12-02-states-r100bn-plan-to-take-on-sas-fuel-giants/"
+    },
+    {
+      "id": "za-20261119-island-view-new-entrants",
+      "date": "2026-11-19",
+      "region": "za",
+      "tag": "Terminals",
+      "title": "Island View opens existing tank space to new fuel companies",
+      "summary": "Transnet National Ports Authority has invited companies to apply for storage and handling capacity at Durban's Island View Precinct, which takes about 74% of South Africa's liquid bulk imports. The call covers existing tanks only, with successful applicants negotiating directly with the current terminal operators. Non-binding expressions of interest close on 29 January 2027, and TNPA has not said how much capacity is available.",
+      "source": "The Rio Times",
+      "url": "https://www.riotimesonline.com/transnet-tnpa-durban-island-view-fuel-hub-new-entrants/"
+    },
+    {
+      "id": "za-20261116-milnerton-recommission",
+      "date": "2026-11-16",
+      "region": "za",
+      "tag": "Storage",
+      "title": "State moves to revive the Milnerton crude storage terminal",
+      "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
+      "source": "Business Day",
+      "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "za-20261015-strategic-stocks-cabinet",
+      "date": "2026-10-15",
+      "region": "za",
+      "tag": "Policy",
+      "title": "Strategic stocks policy due for a cabinet decision by year-end",
+      "summary": "The CEF expects cabinet to decide by the end of 2026 on raising the state's emergency reserves from 40 to 60 days of net imports. Private companies would have to hold at least 21 days, and at least 30% of counted reserves would have to be refined product rather than crude. The proposal also favours moving storage closer to inland demand centres.",
+      "source": "S&P Global",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/101526-south-africa-aims-to-formalize-new-oil-stock-policy-by-year-end-cef"
+    },
+    {
+      "id": "za-20261005-transnet-five-depots",
+      "date": "2026-10-05",
+      "region": "za",
+      "tag": "Depots",
+      "title": "Transnet Pipelines puts five inland depots out on 10-year leases",
+      "summary": "The Bethlehem, Kroonstad and Magdala depots in the Free State, the Ladysmith facility in KwaZulu-Natal and the Standerton depot in Mpumalanga are offered on operate-and-maintain leases of at least ten years. Bids for all five closed at 17:00 on 4 December. Storage capacities were not published.",
+      "source": "Engineering News",
+      "url": "https://www.engineeringnews.co.za/article/transnet-pipelines-seeks-leasing-partners-for-five-inland-fuel-storage-facilities-2026-10-05"
+    },
+    {
+      "id": "za-20260923-sapref-cost",
+      "date": "2026-09-23",
+      "region": "za",
+      "tag": "Refineries",
+      "title": "Sapref rebuild priced at about $7.15bn",
+      "summary": "The CEF says turning the flood-damaged Durban refinery into a 400,000 to 650,000 barrels-a-day plant will cost around $7.15bn, with Treasury approval needed and a final investment decision targeted for 2027/28. Early revenue would come from reviving LPG import and distribution and leasing out existing tanks. No funding details were given.",
+      "source": "Engineering News",
+      "url": "https://engineeringnews.co.za/article/south-africa-faces-8bn-bill-to-revive-state-owned-refineries-2026-09-23"
+    },
+    {
+      "id": "in-20261214-hormuz-two-attacks",
+      "date": "2026-12-14",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Two tankers confirmed hit off Oman in the Strait of Hormuz",
+      "summary": "UKMTO reported a tanker struck and set alight 11 nautical miles northeast of Limah, Oman, on 14 December, with the crew abandoning ship, after another vessel was hit off Khasab on 11 December. Iran claimed five tankers had struck mines, which US Central Command denied. Washington wants more ships to transit but is reportedly not offering added military cover.",
+      "sa": "Oman was South Africa's largest diesel supplier in the 12 months to October 2026, at 27.9% of import volume (SARS trade data).",
+      "source": "Seatrade Maritime",
+      "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+    },
+    {
+      "id": "in-20261210-fujairah-sohar-idle",
+      "date": "2026-12-10",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Tankers hold back from the Fujairah and Sohar transfer hubs",
+      "summary": "At least six tankers heading for ship-to-ship transfers at Fujairah and Sohar are idling in the Gulf of Oman and Arabian Sea, some now behind their 5 to 15 December arrival dates. Vessel numbers at the Fujairah anchorage fell by more than 40 between 3 and 6 December as attacks intensified. Bloomberg reports the hold-ups could mean late deliveries.",
+      "sa": "Oman and the UAE together supplied 36.2% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "gCaptain / Bloomberg",
+      "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+    },
+    {
+      "id": "in-20261209-gulf-diesel-prewar",
+      "date": "2026-12-09",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Exports",
+      "title": "Gulf diesel exports back at prewar volumes in November",
+      "summary": "Vortexa data shows seaborne diesel and gasoil exports from the Middle East Gulf recovered to prewar levels in November, after falling about 75% between February and March. Record loadings at ports east of Hormuz drove the recovery, even as tanker attacks reached a record. Oman's Duqm refinery has handled 301 export vessels this year.",
+      "sa": "Gulf producers supplied about 49% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/amp/story/shipping/tankers/middle-east-gulf-diesel-exports"
+    },
+    {
+      "id": "in-20261030-india-exports-13-month-high",
+      "date": "2026-10-30",
+      "region": "intl",
+      "group": "india",
+      "tag": "Exports",
+      "title": "India's diesel exports hit a 13-month high, led by Reliance",
+      "summary": "Kpler data shows India exported about 705,000 barrels a day of diesel in October, its highest since September 2025. Reliance shipped about 547,000 barrels a day, roughly 78% of the total. South Africa was among the four largest destinations.",
+      "sa": "The source puts South Africa's share of India's October diesel exports at about 53,000 barrels a day.",
+      "source": "ThePrint",
+      "url": "https://theprint.in/economy/indias-diesel-exports-hit-13-month-high-as-refiners-tap-high-margins-and-global-supply-crunch/3085948/"
+    },
+    {
+      "id": "in-20261208-dangote-africa-record",
+      "date": "2026-12-08",
+      "region": "intl",
+      "group": "atlantic",
+      "tag": "Refineries",
+      "title": "Dangote's shipments to African markets hit a record",
+      "summary": "Vortexa data shows Nigeria's Dangote refinery sent more than 410,000 barrels a day of oil products to African markets in November, the most since it started up in early 2024. Most went to Nigeria and other West African buyers. The group says it wants direct supply deals with more African countries and signed a fuel purchase framework with the DRC in November.",
+      "sa": "The report names no southern African buyers. Nigeria supplied 2.2% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828944"
+    }
+  ]
+}
