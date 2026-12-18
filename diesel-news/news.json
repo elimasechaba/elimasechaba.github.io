@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:30:00+02:00",
+  "updated": "2026-12-18T05:16:47+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -30,36 +30,6 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
-    },
-    {
-      "id": "za-20261015-strategic-stocks-cabinet",
-      "date": "2026-10-15",
-      "region": "za",
-      "tag": "Policy",
-      "title": "Strategic stocks policy due for a cabinet decision by year-end",
-      "summary": "The CEF expects cabinet to decide by the end of 2026 on raising the state's emergency reserves from 40 to 60 days of net imports. Private companies would have to hold at least 21 days, and at least 30% of counted reserves would have to be refined product rather than crude. The proposal also favours moving storage closer to inland demand centres.",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/101526-south-africa-aims-to-formalize-new-oil-stock-policy-by-year-end-cef"
-    },
-    {
-      "id": "za-20261005-transnet-five-depots",
-      "date": "2026-10-05",
-      "region": "za",
-      "tag": "Depots",
-      "title": "Transnet Pipelines puts five inland depots out on 10-year leases",
-      "summary": "The Bethlehem, Kroonstad and Magdala depots in the Free State, the Ladysmith facility in KwaZulu-Natal and the Standerton depot in Mpumalanga are offered on operate-and-maintain leases of at least ten years. Bids for all five closed at 17:00 on 4 December. Storage capacities were not published.",
-      "source": "Engineering News",
-      "url": "https://www.engineeringnews.co.za/article/transnet-pipelines-seeks-leasing-partners-for-five-inland-fuel-storage-facilities-2026-10-05"
-    },
-    {
-      "id": "za-20260923-sapref-cost",
-      "date": "2026-09-23",
-      "region": "za",
-      "tag": "Refineries",
-      "title": "Sapref rebuild priced at about $7.15bn",
-      "summary": "The CEF says turning the flood-damaged Durban refinery into a 400,000 to 650,000 barrels-a-day plant will cost around $7.15bn, with Treasury approval needed and a final investment decision targeted for 2027/28. Early revenue would come from reviving LPG import and distribution and leasing out existing tanks. No funding details were given.",
-      "source": "Engineering News",
-      "url": "https://engineeringnews.co.za/article/south-africa-faces-8bn-bill-to-revive-state-owned-refineries-2026-09-23"
     },
     {
       "id": "in-20261214-hormuz-two-attacks",
@@ -96,6 +66,18 @@
       "sa": "Gulf producers supplied about 49% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "Baird Maritime",
       "url": "https://www.bairdmaritime.com/amp/story/shipping/tankers/middle-east-gulf-diesel-exports"
+    },
+    {
+      "id": "in-20261209-gulf-of-oman-threat-level",
+      "date": "2026-12-09",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Gulf of Oman threat level raised after six vessel attacks in two weeks",
+      "summary": "The Joint Maritime Information Center raised its threat level for the Gulf of Oman to \"substantial\" from \"moderate\" after six vessels were attacked there over two weeks. The anchorages off Fujairah serve as ship-to-ship transfer hubs for oil that has passed through Hormuz, and about 120 vessels were still waiting there despite the count falling by more than 40 between 3 and 6 December.",
+      "sa": "Oman (27.9%) and the UAE (8.3%) supplied over a third of SA's diesel imports in the 12 months to October 2026 (SARS trade data), and Fujairah and Sohar are key loading hubs for those cargoes.",
+      "source": "Insurance Journal (Bloomberg)",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
     },
     {
       "id": "in-20261030-india-exports-13-month-high",
