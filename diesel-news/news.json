@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:16:47+02:00",
+  "updated": "2026-12-19T05:17:51+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -10,6 +10,16 @@
       "summary": "The Central Energy Fund has issued a request for proposals for a national downstream business with depots, filling stations and logistics in all nine provinces, giving the appointed consultant two years for planning, design and site selection. The proposal cites a 15% to 30% allocation at Durban's Island View Terminal, which handles about 74% of the country's liquid bulk fuel imports. Separately, TNPA has concluded 25-year agreements with five Richards Bay terminal operators, including the CEF, expected to bring R17bn in combined investment.",
       "source": "TimesLIVE",
       "url": "https://www.timeslive.co.za/news/2026-12-02-states-r100bn-plan-to-take-on-sas-fuel-giants/"
+    },
+    {
+      "id": "za-20261202-island-view-parliament",
+      "date": "2026-12-02",
+      "region": "za",
+      "tag": "Terminals",
+      "title": "National Assembly backs wider access to Island View fuel storage",
+      "summary": "The National Assembly adopted a committee report on 1 December saying black industrialists and traders should get enough access to fuel storage and handling at Durban's Island View Precinct to compete. The inquiry followed Transport Minister Barbara Creecy's directive extending existing terminal operators' leases by 25 years. Creecy told MPs a supplementary directive sets aside 10% for new entrants, with about 96.5 million litres (around 13% of the precinct) already secured and the share expected to reach about 27.8% in later phases.",
+      "source": "Engineering News",
+      "url": "https://www.engineeringnews.co.za/article/transformation-in-focus-as-mps-support-move-to-open-access-to-durban-fuel-hub-for-black-traders-2026-12-02"
     },
     {
       "id": "za-20261119-island-view-new-entrants",
@@ -30,6 +40,18 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261218-hormuz-eight-tankers",
+      "date": "2026-12-18",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "At least eight tankers reported hit in Hormuz in a single day",
+      "summary": "At least eight oil tankers were hit in a record day of attacks as Iran targeted ships on the Omani side of the Strait of Hormuz. The IRGC said four tankers exploded after striking mines on Thursday 17 December, two of them north of Khasab. Iran also warned that ships doing unauthorised ship-to-ship crude transfers would face closer monitoring.",
+      "sa": "Oman and the UAE together supplied about 36% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "The New Arab",
+      "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
     },
     {
       "id": "in-20261214-hormuz-two-attacks",
@@ -90,6 +112,18 @@
       "sa": "The source puts South Africa's share of India's October diesel exports at about 53,000 barrels a day.",
       "source": "ThePrint",
       "url": "https://theprint.in/economy/indias-diesel-exports-hit-13-month-high-as-refiners-tap-high-margins-and-global-supply-crunch/3085948/"
+    },
+    {
+      "id": "in-20261215-nigeria-diesel-imports",
+      "date": "2026-12-15",
+      "region": "intl",
+      "group": "atlantic",
+      "tag": "Imports",
+      "title": "Nigeria's diesel imports jump while Dangote exports half its output",
+      "summary": "Nigeria's diesel imports rose to about 6.1 million litres a day in October from 0.6 million in September, according to regulator figures. Over the same month the Dangote refinery produced about 25.14 million litres of diesel a day and exported about 12.95 million litres, roughly 52% of output. Imports made up about 36% of Nigeria's diesel supply in October.",
+      "sa": "Nigeria supplied about 2.2% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/15/nigerian-billionaire-aliko-dangotes-refinery-faces-917-jump-in-diesel-imports/"
     },
     {
       "id": "in-20261208-dangote-africa-record",
