@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:17:51+02:00",
+  "updated": "2026-12-20T05:22:05+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -42,6 +42,18 @@
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
     },
     {
+      "id": "in-20261219-hormuz-two-mine-strikes",
+      "date": "2026-12-19",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Iran says two more tankers struck mines in the Strait of Hormuz",
+      "summary": "The IRGC Navy said on 19 December that two oil tankers using what it called unauthorised routes hit sea mines, one north of Ghannam Island and the other in the eastern part of the strait. According to the statement, both vessels caught fire and were abandoned. The report names no ships and cites no independent confirmation.",
+      "sa": "Gulf suppliers made up about 49% of SA's diesel imports in the 12 months to October 2026, with Oman alone at 27.9% (SARS trade data).",
+      "source": "TASS",
+      "url": "https://tass.com/world/2238309"
+    },
+    {
       "id": "in-20261218-hormuz-eight-tankers",
       "date": "2026-12-18",
       "region": "intl",
@@ -52,6 +64,18 @@
       "sa": "Oman and the UAE together supplied about 36% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "The New Arab",
       "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    },
+    {
+      "id": "in-20261216-fujairah-stocks-nine-month-high",
+      "date": "2026-12-16",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Storage",
+      "title": "Fujairah oil product stocks climb to a nine-month high",
+      "summary": "Oil product inventories at the UAE's Fujairah hub rose 26% in the week to 14 December, reaching 14.62 million barrels, the highest since 9 March, according to Fujairah Oil Industry Zone data. Middle distillates, the category that includes diesel, rose 48% to 3.528 million barrels, the most since 19 January.",
+      "sa": "The UAE supplied 8.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "S&P Global Energy",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/121626-fujairah-data-oil-product-stockpiles-climb-26-in-one-week-to-nine-month-high"
     },
     {
       "id": "in-20261214-hormuz-two-attacks",
