@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:22:05+02:00",
+  "updated": "2026-12-21T05:17:40+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -124,6 +124,54 @@
       "sa": "Oman (27.9%) and the UAE (8.3%) supplied over a third of SA's diesel imports in the 12 months to October 2026 (SARS trade data), and Fujairah and Sohar are key loading hubs for those cargoes.",
       "source": "Insurance Journal (Bloomberg)",
       "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+    },
+    {
+      "id": "in-20261126-hormuz-tanker-traffic-up",
+      "date": "2026-11-26",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Tanker transits through Hormuz edge up despite more attacks",
+      "summary": "Ship-tracking data cited by OilPrice show the seven-day average of crude, fuel and LNG tankers crossing Hormuz topped 26 a day between 1 and 19 November, up from under 25 on most days in October. Smaller Aframax tankers carried more of the flow while VLCC and Suezmax transits slipped, and a record number of LR2 product tankers switched to crude. Attacks and mine incidents were at a wartime high over the same period.",
+      "sa": "Gulf producers supplied about 49% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Traffic-at-Hormuz-Ticks-Up-Despite-Intensified-Attacks.html"
+    },
+    {
+      "id": "in-20261125-ras-tanura-refinery-attack",
+      "date": "2026-11-25",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Refineries",
+      "title": "Houthis claim another attack on Saudi Arabia's Ras Tanura refinery",
+      "summary": "Yemen's Houthis said they attacked Ras Tanura, Saudi Arabia's largest refinery, and that the strike started fires; satellite imagery showed thick smoke over the site. The Saudi-led coalition said it destroyed four drones over Ras Tanura but did not say the plant was hit. The 550,000 b/d refinery sits beside one of the world's largest crude export terminals and was also targeted earlier in the conflict.",
+      "sa": "Saudi Arabia supplied 2.1% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Hydrocarbon Processing",
+      "url": "https://hydrocarbonprocessing.com/news/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/"
+    },
+    {
+      "id": "in-20261123-duqm-934-export-cargoes",
+      "date": "2026-11-23",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Exports",
+      "title": "Oman's Duqm refinery passes 934 export cargoes",
+      "summary": "The CEO of OQ8, which runs Oman's Duqm refinery, said the plant has loaded 934 export shipments of refined products since May 2023, including 301 so far in 2026. The 255,000 b/d refinery, a 50-50 venture between OQ and Kuwait Petroleum International, runs on a 65% Kuwaiti and 35% Omani crude slate and sits outside the Strait of Hormuz on Oman's Arabian Sea coast.",
+      "sa": "The source says Duqm's buyers are spread across Asia, Africa and Europe; Oman supplied 27.9% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "OrePulse",
+      "url": "https://www.orepulse.com/news/omans-duqm-refinery-logs-934-export-shipments-since-2023-ceo-says"
+    },
+    {
+      "id": "in-20261214-jamnagar-europe-peak",
+      "date": "2026-12-14",
+      "region": "intl",
+      "group": "india",
+      "tag": "Exports",
+      "title": "Jamnagar's fuel shipments to Europe reach a post-ban high",
+      "summary": "Citing CREA data, BusinessWorld reports that refined product shipments from Reliance's Jamnagar refinery to European ports hit their highest monthly level in November since EU curbs on fuels made from Russian crude took effect. Jamnagar took 17% more Russian crude in the month even as the value of India's Russian crude imports fell 41% from October.",
+      "sa": "India supplied 23.7% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "BusinessWorld",
+      "url": "https://www.businessworld.in/article/india-s-russian-crude-imports-fall-41-in-november-reliance-s-europe-shipments-hit-peak-638112"
     },
     {
       "id": "in-20261030-india-exports-13-month-high",
