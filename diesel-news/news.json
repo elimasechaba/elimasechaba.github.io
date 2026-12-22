@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:17:40+02:00",
+  "updated": "2026-12-22T05:16:43+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,30 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261221-hormuz-13-attacks-week",
+      "date": "2026-12-21",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Hormuz ship attacks reach a weekly record of 13",
+      "summary": "A BBC Verify analysis of UKMTO data, carried by Newswire, counts at least 13 vessels struck between 14 and 20 December, most of them oil tankers. That is the highest seven-day total in UKMTO reporting since the war began in February. Maritime intelligence firm Vanguard puts at least three of that week's attacks near Fujairah, though the report says traffic and crude flows have not yet been significantly disrupted.",
+      "sa": "Oman and the UAE together supplied about 36% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Newswire (BBC)",
+      "url": "https://www.newswire.lk/2026/12/21/ship-attacks-in-strait-of-hormuz-hit-record-high-of-13-in-a-week/"
+    },
+    {
+      "id": "in-20261221-hormuz-tanker-bulker-hit",
+      "date": "2026-12-21",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Tanker and bulk carrier hit by projectiles in Hormuz",
+      "summary": "UKMTO reported that a tanker and a bulk carrier were struck by projectiles in the Strait of Hormuz on Sunday, hitting the tanker's bow and the bulk carrier's starboard quarter. The tanker's fire was put out and no casualties or environmental damage were reported. US Central Command said it had redirected 174 commercial vessels and disabled seven under its blockade of Iran.",
+      "sa": "Gulf suppliers made up about 49% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
     },
     {
       "id": "in-20261219-hormuz-two-mine-strikes",
