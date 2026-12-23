@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:16:43+02:00",
+  "updated": "2026-12-23T05:22:29+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,18 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261222-hormuz-five-tankers-mines",
+      "date": "2026-12-22",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Iran says five more tankers hit mines in the Strait of Hormuz",
+      "summary": "Iran's IRGC Navy said on 22 December that four tankers struck mines and caught fire on the eastern and western sides of the strait, two of them allegedly doing unauthorised ship-to-ship oil transfers. The Iranian Army Navy separately claimed a fifth tanker hit a mine after entering a restricted zone with its radar off. Neither statement named the ships, and UKMTO and US Central Command had not confirmed the account.",
+      "sa": "Oman and the UAE, whose waters host the transfer hubs near the strait, supplied 27.9% and 8.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "GSM Global News",
+      "url": "https://gsmglobalnews.com/article/d20261222-hormuz5tankers1.html"
     },
     {
       "id": "in-20261221-hormuz-13-attacks-week",
@@ -100,6 +112,18 @@
       "sa": "The UAE supplied 8.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "S&P Global Energy",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/121626-fujairah-data-oil-product-stockpiles-climb-26-in-one-week-to-nine-month-high"
+    },
+    {
+      "id": "in-20261216-fujairah-sts-shifts-oman",
+      "date": "2026-12-16",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Ship-to-ship transfers drift from Fujairah to Oman as strikes continue",
+      "summary": "Iran struck at least five ships off Fujairah in a week, and some idle tankers switched their transfer destination from Fujairah to Oman's Sohar and Mina Al Fahal. Adnoc is fast-tracking a second 1.5 million barrel-a-day pipeline to Fujairah to double flows there by 2027. Citing the IEA, the report says Gulf oil exports fell almost 1 million barrels a day in November to 17.8 million, 28% below prewar levels.",
+      "sa": "The UAE and Oman together supplied about 36% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "EnterpriseAM",
+      "url": "https://enterpriseam.com/uae/2026/12/16/strikes-off-fujairah-threaten-the-route-uae-built-to-get-around-hormuz/"
     },
     {
       "id": "in-20261214-hormuz-two-attacks",
