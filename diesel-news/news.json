@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:22:29+02:00",
+  "updated": "2026-12-24T05:21:55+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -76,6 +76,18 @@
       "sa": "Gulf suppliers made up about 49% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+    },
+    {
+      "id": "in-20261220-basra-sts-drone",
+      "date": "2026-12-20",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Ports",
+      "title": "Drone hits tanker in Basra's ship-to-ship loading area",
+      "summary": "A drone struck the Marshall Islands-flagged tanker SHT2 in the ship-to-ship loading area off Iraq's Basra ports on 20 December, damaging its funnel. Debris also hit the Panama-flagged OPHELIA1 nearby, and no casualties were reported. UKMTO separately logged a tanker struck about 22.5 nautical miles south of Al Faw.",
+      "sa": "Gulf origins supplied about 49% of South Africa's diesel imports in the 12 months to October 2026, though Iraq is not among the main origins (SARS trade data).",
+      "source": "gCaptain (Reuters)",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
     },
     {
       "id": "in-20261219-hormuz-two-mine-strikes",
