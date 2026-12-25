@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:21:55+02:00",
+  "updated": "2026-12-25T05:17:15+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,18 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261224-hormuz-four-tankers-basra",
+      "date": "2026-12-24",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Iran says four more tankers hit mines in Hormuz as drones strike tankers off Basra",
+      "summary": "Iran says four oil tankers caught fire after hitting sea mines in the eastern Strait of Hormuz overnight, bringing its count to 11 vessels hit in the strait and western Gulf of Oman over two days. Iraq's Security Media Cell reported a drone attack on three tankers in Iraqi waters south of the Basra oil terminal, and Iraq could not export oil that day. Kpler said December traffic through the strait is still below its January baseline.",
+      "sa": "Oman, the UAE, Bahrain, Kuwait and Saudi Arabia together supplied about 49% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
     },
     {
       "id": "in-20261222-hormuz-five-tankers-mines",
@@ -244,6 +256,18 @@
       "sa": "The source puts South Africa's share of India's October diesel exports at about 53,000 barrels a day.",
       "source": "ThePrint",
       "url": "https://theprint.in/economy/indias-diesel-exports-hit-13-month-high-as-refiners-tap-high-margins-and-global-supply-crunch/3085948/"
+    },
+    {
+      "id": "in-20261217-dangote-107pct-november",
+      "date": "2026-12-17",
+      "region": "intl",
+      "group": "atlantic",
+      "tag": "Refineries",
+      "title": "Dangote refinery ran at 107% of capacity in November",
+      "summary": "Regulator NMDPRA's November fact sheet shows the Lekki refinery running at 107.23% of its 650,000 bpd nameplate, up from 103.73% in October. It produced about 28.4 million litres a day of diesel alongside 46.16 million litres of petrol and 25.88 million litres of aviation fuel. Crude imports fell 47% as local crude rose to 91.4% of intake.",
+      "sa": "Nigeria supplied 2.2% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/17/nigerian-billionaire-aliko-dangotes-refinery-runs-at-107-of-capacity-in-november/"
     },
     {
       "id": "in-20261215-nigeria-diesel-imports",
