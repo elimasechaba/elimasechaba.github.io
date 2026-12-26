@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:17:15+02:00",
+  "updated": "2026-12-26T05:21:40+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,30 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261225-hormuz-irgc-two-tankers-mines",
+      "date": "2026-12-25",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "IRGC says two more tankers caught fire after hitting mines east of Hormuz",
+      "summary": "Iran's IRGC Navy said two oil tankers caught fire after separate explosions east of the Strait of Hormuz and north of Ghanam Island, and claimed both were smuggling oil through ship-to-ship transfers. Iran's regular navy separately said three tankers hit mines on Thursday evening, and IRNA put the two-day tally of tankers struck at 12. The claims come from Iranian state sources and were not independently verified.",
+      "sa": "Oman, the UAE and Bahrain together supplied about 42% of SA's diesel imports in the 12 months to October 2026 (SARS trade data), much of it loaded near these waters.",
+      "source": "Republic World",
+      "url": "https://www.republicworld.com/world-news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-2026-12-25-144091"
+    },
+    {
+      "id": "in-20261224-hormuz-transits-fall-41pct",
+      "date": "2026-12-24",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Hormuz crossings fall 41% in a week as anchorage strikes mount",
+      "summary": "Strait of Hormuz transits dropped to 126 last week from 215 the week before, according to Kpler and MarineTraffic data cited by the paper. At least four vessels were hit on Tuesday off the UAE and Iraq, including the LNG carrier GasLog Greece near Fujairah. One analyst counted 13 Iranian strikes on ships at anchorages this month, six of them at Fujairah and three at Khor Fakkan.",
+      "sa": "The Gulf supplied about 49% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
     },
     {
       "id": "in-20261224-hormuz-four-tankers-basra",
