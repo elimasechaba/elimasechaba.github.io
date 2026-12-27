@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:21:40+02:00",
+  "updated": "2026-12-27T05:17:17+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -76,6 +76,18 @@
       "sa": "Oman, the UAE, Bahrain, Kuwait and Saudi Arabia together supplied about 49% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+    },
+    {
+      "id": "in-20261224-houthis-hit-yanbu-riyadh-refineries",
+      "date": "2026-12-24",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Refineries",
+      "title": "Houthis strike Saudi Yanbu and Riyadh refineries as Hormuz traffic stays thin",
+      "summary": "Engine reports that Houthi forces struck a distillation tower at Saudi Arabia's Yanbu refinery, starting a fire, and also hit the Riyadh refinery and the Shedgum gas plant. Windward data cited in the report counted only 14 vessels crossing Hormuz in a 24-hour period, 11 of them with transponders off. The IMO has logged 180 incidents involving ships in the region as of 23 December.",
+      "sa": "Saudi Arabia supplied 2.1% of SA's diesel imports in the 12 months to October 2026 (SARS trade data); Gulf suppliers as a whole supplied about 49%.",
+      "source": "Engine",
+      "url": "https://engine.online/news/middle-east-war-strait-of-hormuz-remains-volatile-chokepoint-as-2026-ends-85fa"
     },
     {
       "id": "in-20261222-hormuz-five-tankers-mines",
@@ -256,6 +268,18 @@
       "sa": "The source says Duqm's buyers are spread across Asia, Africa and Europe; Oman supplied 27.9% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "OrePulse",
       "url": "https://www.orepulse.com/news/omans-duqm-refinery-logs-934-export-shipments-since-2023-ceo-says"
+    },
+    {
+      "id": "in-20261118-bahrain-sitra-near-full-capacity",
+      "date": "2026-11-18",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Refineries",
+      "title": "Bahrain's war-damaged Sitra refinery nears full capacity, Bapco says",
+      "summary": "Bapco Energies CEO Mark Thomas said the 415,000 barrel-per-day Sitra refinery, hit six times by Iranian strikes, was running above 80% of capacity and should reach full rates by year-end. Before the war about 85% of its output was exported through Hormuz, but around 80% now goes to Gulf neighbours short of fuel, including diesel sales to Iraq. Thomas called that shift temporary and said export pressure will return as rival plants are repaired.",
+      "sa": "Bahrain supplied 6.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/11/18/bahrains-war-hit-sitra-refinery-weeks-away-from-full-capacity-bapco-energies-ceo-says/"
     },
     {
       "id": "in-20261214-jamnagar-europe-peak",
