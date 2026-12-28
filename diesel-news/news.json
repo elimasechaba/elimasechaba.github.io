@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:17:17+02:00",
+  "updated": "2026-12-28T05:17:39+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -42,6 +42,18 @@
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
     },
     {
+      "id": "in-20261228-khasab-tanker-strike",
+      "date": "2026-12-28",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Tanker hit by unidentified projectile off Oman's Khasab",
+      "summary": "UKMTO said a tanker heading inbound through the Strait of Hormuz was struck by an unidentified projectile 18 nautical miles northeast of Khasab, Oman. All crew were reported safe. The vessel was not named and no party was identified as responsible.",
+      "sa": "Gulf suppliers together accounted for about 49% of South Africa's diesel imports in the 12 months to October 2026, with Oman the largest at 27.9% (SARS trade data).",
+      "source": "Sabq",
+      "url": "https://sabq.org/en/article/tanker-struck-by-unidentified-projectile-northeast-of-omans-khasab"
+    },
+    {
       "id": "in-20261225-hormuz-irgc-two-tankers-mines",
       "date": "2026-12-25",
       "region": "intl",
@@ -52,6 +64,18 @@
       "sa": "Oman, the UAE and Bahrain together supplied about 42% of SA's diesel imports in the 12 months to October 2026 (SARS trade data), much of it loaded near these waters.",
       "source": "Republic World",
       "url": "https://www.republicworld.com/world-news/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-2026-12-25-144091"
+    },
+    {
+      "id": "in-20261225-jubail-tanker-fire",
+      "date": "2026-12-25",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Tanker set alight by projectile 66 nautical miles off Saudi Arabia's Jubail",
+      "summary": "A tanker was hit by an unknown projectile about 66 nautical miles northeast of Jubail on 25 December, according to UKMTO warning 270-26, based on a third-party report. The fire was put out and the crew were reported safe. The report says it was the third UKMTO tanker-attack warning in the northern Gulf since 22 December, and that UKMTO logged 43 attacks among 53 maritime alerts over the previous 30 days.",
+      "sa": "Saudi Arabia, Kuwait and Bahrain together supplied 12.7% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "Sabq",
+      "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and"
     },
     {
       "id": "in-20261224-hormuz-transits-fall-41pct",
