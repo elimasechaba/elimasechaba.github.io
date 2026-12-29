@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:17:39+02:00",
+  "updated": "2026-12-29T05:21:49+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -52,6 +52,18 @@
       "sa": "Gulf suppliers together accounted for about 49% of South Africa's diesel imports in the 12 months to October 2026, with Oman the largest at 27.9% (SARS trade data).",
       "source": "Sabq",
       "url": "https://sabq.org/en/article/tanker-struck-by-unidentified-projectile-northeast-of-omans-khasab"
+    },
+    {
+      "id": "in-20261227-christmas-attacks-al-tarf",
+      "date": "2026-12-27",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Two seafarers killed on tanker off Oman as Gulf incidents pass 250",
+      "summary": "Two crew members died and three were injured when the Nicaragua-flagged tanker Al Tarf was struck in the Gulf of Oman on Christmas Eve, according to the IMO. Further tankers were hit in the Persian Gulf, the Strait of Hormuz and off Saudi Arabia on December 25 and 26, taking the JMIC's count of confirmed vessel incidents since March 1 to 251. JMIC logged 105 escorted Hormuz transits from December 24 to 26, about 35 a day, still well below prewar traffic.",
+      "sa": "Oman is SA's largest diesel supplier at 27.9% of imports and Gulf origins total about 49% over the 12 months to October 2026 (SARS trade data).",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
     },
     {
       "id": "in-20261225-hormuz-irgc-two-tankers-mines",
