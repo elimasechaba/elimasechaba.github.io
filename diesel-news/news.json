@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:21:49+02:00",
+  "updated": "2026-12-30T05:21:43+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,30 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20261230-hormuz-inbound-tanker-hit",
+      "date": "2026-12-30",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Another inbound tanker hit by a projectile in the Strait of Hormuz",
+      "summary": "UKMTO reported late on December 29 that a tanker heading into the Gulf through the Strait of Hormuz was struck by an unknown projectile. The crew were reported safe and there was no environmental impact; the ship was not named and no one was blamed. Gulf News counts 11 tanker-related UKMTO reports across seven days in December.",
+      "sa": "Gulf origins supplied about 49% of South Africa's diesel imports in the 12 months to October 2026, led by Oman at 27.9% (SARS trade data).",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+      "id": "in-20261229-ocean-freedom-al-faw",
+      "date": "2026-12-29",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Seafarer killed on tanker off Oman as projectile lands near Iraqi shipping lane",
+      "summary": "An Indian crew member died when the Antigua and Barbuda-flagged Ocean Freedom was hit by a drone on December 28, India's foreign ministry said; the other 16 Indian crew are safe. The same day a tanker caught fire after being struck about 7 nautical miles north of Khasab, Oman, and Qatar's LNG carrier Bu Samra was damaged in Hormuz. UKMTO also reported a projectile exploding near a tanker about 42 nautical miles south of Iraq's Al Faw, without damage.",
+      "sa": "Gulf origins supplied about 49% of South Africa's diesel imports in the 12 months to October 2026, led by Oman at 27.9% (SARS trade data).",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     },
     {
       "id": "in-20261228-khasab-tanker-strike",
@@ -328,18 +352,6 @@
       "sa": "India supplied 23.7% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "BusinessWorld",
       "url": "https://www.businessworld.in/article/india-s-russian-crude-imports-fall-41-in-november-reliance-s-europe-shipments-hit-peak-638112"
-    },
-    {
-      "id": "in-20261030-india-exports-13-month-high",
-      "date": "2026-10-30",
-      "region": "intl",
-      "group": "india",
-      "tag": "Exports",
-      "title": "India's diesel exports hit a 13-month high, led by Reliance",
-      "summary": "Kpler data shows India exported about 705,000 barrels a day of diesel in October, its highest since September 2025. Reliance shipped about 547,000 barrels a day, roughly 78% of the total. South Africa was among the four largest destinations.",
-      "sa": "The source puts South Africa's share of India's October diesel exports at about 53,000 barrels a day.",
-      "source": "ThePrint",
-      "url": "https://theprint.in/economy/indias-diesel-exports-hit-13-month-high-as-refiners-tap-high-margins-and-global-supply-crunch/3085948/"
     },
     {
       "id": "in-20261217-dangote-107pct-november",
