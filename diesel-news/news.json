@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:21:43+02:00",
+  "updated": "2026-12-31T05:22:20+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -52,6 +52,18 @@
       "sa": "Gulf origins supplied about 49% of South Africa's diesel imports in the 12 months to October 2026, led by Oman at 27.9% (SARS trade data).",
       "source": "Gulf News",
       "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+      "id": "in-20261230-fujairah-year-end-stocks",
+      "date": "2026-12-30",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Storage",
+      "title": "Fujairah oil product stocks end 2026 down 41%, but middle distillates up 40%",
+      "summary": "Platts reports that total oil product inventories at the UAE's Fujairah hub slipped 0.4% in the week to December 28, to 11.015 million barrels, leaving them 41% lower over 2026, the biggest annual fall on record. Middle distillates, which include diesel and jet fuel, went the other way: they rose 6.5% in the week to 2.969 million barrels and are 40% higher than at the end of 2025. Total stocks had hit a record low of 5.145 million barrels on June 15 after Hormuz shipping was disrupted.",
+      "sa": "The UAE supplied 8.3% of South Africa's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "S&P Global Energy",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/123026-fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop"
     },
     {
       "id": "in-20261229-ocean-freedom-al-faw",
