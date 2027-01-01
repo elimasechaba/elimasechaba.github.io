@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:22:20+02:00",
+  "updated": "2027-01-01T05:17:03+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -40,6 +40,30 @@
       "summary": "The South African National Petroleum Company is looking for service providers to recommission the Cape Town facility, which has 39 tanks of about 200,000 barrels each and last moved product in 2015. Inspections point to repairs on tank floors, shells, roofs, piping and safety systems, and no cost or funding plan has been given. The project ties into a policy requiring the state to hold 60 days of net-import cover.",
       "source": "Business Day",
       "url": "https://www.businessday.co.za/news/2026-11-16-milnerton-oil-tanks-targeted-in-push-to-secure-sas-fuel-supplies/"
+    },
+    {
+      "id": "in-20270101-al-faya-tanker-hit",
+      "date": "2027-01-01",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "VLCC bound for Fujairah hit by projectile near Hormuz, three crew missing",
+      "summary": "India's shipping minister Sarbananda Sonowal said the Liberia-flagged supertanker MT AL FAYA was struck by a projectile on 31 December while sailing to Fujairah to transit the Strait of Hormuz. Three crew members, two of them Indian, were unaccounted for, and firefighting and search-and-rescue work was under way. The vessel had 13 Indian seafarers on board.",
+      "sa": "The UAE, where Fujairah is a key loading hub, supplied 8.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal"
+    },
+    {
+      "id": "in-20261231-seven-tankers-mines",
+      "date": "2026-12-31",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Iran says seven tankers caught fire after hitting mines in Hormuz",
+      "summary": "Iranian state media, quoting the army, reported that seven tankers caught fire after striking naval mines in the Strait of Hormuz from late on Wednesday 30 December. Reuters could not verify the claim. US Central Command has previously disputed similar Iranian mine claims, saying the main transit routes were cleared earlier in the year.",
+      "sa": "Gulf suppliers accounted for about 49% of SA's diesel imports in the 12 months to October 2026, most of it shipped via Hormuz (SARS trade data).",
+      "source": "MarineLink",
+      "url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423"
     },
     {
       "id": "in-20261230-hormuz-inbound-tanker-hit",
