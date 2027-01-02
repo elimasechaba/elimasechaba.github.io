@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:17:03+02:00",
+  "updated": "2027-01-02T05:17:40+02:00",
   "stories": [
     {
       "id": "za-20261202-cef-downstream-richards-bay",
@@ -52,6 +52,18 @@
       "sa": "The UAE, where Fujairah is a key loading hub, supplied 8.3% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "The Tribune",
       "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal"
+    },
+    {
+      "id": "in-20270101-sohar-tanker-incidents",
+      "date": "2027-01-01",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Shipping",
+      "title": "Two tanker incidents reported off Oman's Sohar",
+      "summary": "UKMTO said one tanker reported an explosion on its port side from an unknown projectile about 9 nautical miles north of Sohar, with no casualties and damage still unknown. In a second incident, a projectile landed in the sea near a tanker about 10 nautical miles north of the port, and that crew was reported safe with no damage. Neither vessel was named.",
+      "sa": "Oman, whose Sohar port sits on the Gulf of Oman, supplied 26.9% of SA's diesel imports in the 12 months to November 2026 (SARS trade data).",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516"
     },
     {
       "id": "in-20261231-seven-tankers-mines",
@@ -256,6 +268,18 @@
       "sa": "Oman and the UAE together supplied about 36% of SA's diesel imports in the 12 months to October 2026 (SARS trade data).",
       "source": "The New Arab",
       "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    },
+    {
+      "id": "in-20261218-kuwait-tanker-purchases",
+      "date": "2026-12-18",
+      "region": "intl",
+      "group": "gulf",
+      "tag": "Exports",
+      "title": "Kuwait plans tanker purchases as product exports lag",
+      "summary": "Kuwait has not brought refined product exports back to pre-conflict levels, with a shortage of product tankers, high insurance costs and slow ship-to-ship operations still limiting refinery runs into 2027. Citing Kpler data, the report says total oil exports fell from about 2.3 million b/d before the conflict to 112,000 b/d in April and have recovered to about 1.15 million b/d. Nearly all of Kuwait's oil exports pass through the Strait of Hormuz.",
+      "sa": "Kuwait supplied 3.5% of SA's diesel imports in the 12 months to November 2026 (SARS trade data).",
+      "source": "MEES",
+      "url": "https://www.mees.com/2026/12/18/refining-petrochemicals/kuwait-plans-tanker-purchases-to-support-products-exports/86907bd0-faf1-11f1-a700-9577f4ab3489"
     },
     {
       "id": "in-20261216-fujairah-stocks-nine-month-high",
